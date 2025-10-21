@@ -1,0 +1,21 @@
+{
+  "model_name": "Logistic Regression",
+  "model_type": "baseline",
+  "vectorization": "TF-IDF",
+  "validation_accuracy": 0.7610709300850146,
+  "validation_f1": 0.7628212901148304,
+  "num_classes": 7,
+  "class_names": [
+    "Anxiety",
+    "Bipolar",
+    "Depression",
+    "Normal",
+    "Personality disorder",
+    "Stress",
+    "Suicidal"
+  ],
+  "features": 5000,
+  "training_samples": 80101,
+  "smote_applied": true,
+  "random_seed": 42
+}

@@ -1,0 +1,21 @@
+{
+  "original_size": 53043,
+  "final_size": 52676,
+  "removed_rows": 367,
+  "train_size": 36893,
+  "val_size": 7881,
+  "test_size": 7902,
+  "num_classes": 7,
+  "class_names": [
+    "Anxiety",
+    "Bipolar",
+    "Depression",
+    "Normal",
+    "Personality disorder",
+    "Stress",
+    "Suicidal"
+  ],
+  "random_seed": 42,
+  "imbalance_ratio": 15.170844939647168,
+  "balance_strategy": "1"
+}
